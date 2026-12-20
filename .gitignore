@@ -1,0 +1,12 @@
+# فایل‌های شخصی و داده؛ این‌ها نباید در مخزن بروزرسانی باشند (توکن و رمز داخل sync_config.json است)
+*.db
+*.db-wal
+*.db-shm
+sync_config.json
+update_config.json
+Arvin Files/
+sync_backups/
+.sync_staging/
+update_backups/
+__pycache__/
+*.pyc
